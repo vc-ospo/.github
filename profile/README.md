@@ -7,6 +7,6 @@ compensating open source student maintainers. VC-OSPO will also provide unpaid s
 to its open source projects. VC-OSPO is the first of its kind to fully support students 
 in the development, management, and contribution of open source code to help build future careers.
 
-Current OSS project: [OS-Cascade](https://opendev.org/x/cascade) Contact Center as a Service
+Current OSS project: [OS-Cascade](https://opendev.org/x/cascade) is a contact center as a service using [OpenStack](https://openstack.org) and [Asterisk](https://github.com/asterisk).
 
 For more information, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
