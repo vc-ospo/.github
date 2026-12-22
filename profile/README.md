@@ -5,7 +5,7 @@ We create, develop, and host open source projects managed and contributed by stu
 Founded in the Fall of 2026 by Dr. Corey Leong, VC-OSPO is funded by the Federal Work Study program for 
 compensating open source student maintainers. VC-OSPO will also provide unpaid student internships to contribute
 to its open source projects. VC-OSPO is the first of its kind to fully support students 
-in the management and development of open source projects to help build future open source and technical careers.
+in the development, management, and contribution of open source code to help build future open source careers.
 
 Current OSS project: [OS-Cascade](https://opendev.org/x/cascade) Contact Center as a Service
 
