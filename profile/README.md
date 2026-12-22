@@ -7,4 +7,4 @@ compensating student maintainers. VC-OSPO will also provide student internships 
 to its open source projects. VC-OSPO is the first of its kind to fully support students 
 in the management and development of open source projects to help build future technical careers.
 
-For more information, contact the Executive Director, Dr. Corey Leong at tba.
+For more information, contact the Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
