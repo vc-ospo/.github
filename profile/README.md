@@ -7,4 +7,6 @@ compensating open source student maintainers. VC-OSPO will also provide unpaid s
 to its open source projects. VC-OSPO is the first of its kind to fully support students 
 in the management and development of open source projects to help build future open source and technical careers.
 
+Current OSS project: [OS-Cascade](https://opendev.org/x/cascade)
+
 For more information, contact the Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
