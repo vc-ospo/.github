@@ -9,4 +9,4 @@ in the management and development of open source projects to help build future o
 
 Current OSS project: [OS-Cascade](https://opendev.org/x/cascade) Contact Center as a Service
 
-For more information, contact the Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
+For more information, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
