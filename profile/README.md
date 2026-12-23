@@ -2,7 +2,14 @@
 
 The VC-OSPO is an open source program office located in the School of Engineering, Technology, and Advanced Manufacturing at [Valencia College](https://valenciacollege.edu) in Orlando, Florida.
 
-We create, develop, and host open source projects managed and contributed by students.
+Our mission is to empower and enhance the student experience through open source software management and development.
+
+Our goals are:
+
+1. Student-led open source delivery on real-world systems.
+2. Career-building internships and maintainer positions for students.
+3. Sustainable upstream practices such as documentation, security, licensing, and community standards.
+4. Public collaboration via workshops and meetings.
 
 Founded in the Fall of 2026 by [Dr. Corey Leong](https://github.com/profcorey), VC-OSPO is funded by the Federal Work Study program for 
 compensating open source student maintainers. VC-OSPO also provides unpaid student internships to contribute
