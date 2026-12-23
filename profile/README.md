@@ -13,7 +13,7 @@ plan, design, and build open source projects for real world use cases.
 ## Current VC-OSPO projects: 
 
 * [OS-Cascade](https://opendev.org/x/cascade) is a contact center as a service using [OpenStack](https://openstack.org) and [Asterisk](https://github.com/asterisk).
-* [PodSpa](https://github.com/podspa) is a monitoring and self-healing cloud native kubernetes service.
+* [PodSpa](https://github.com/podspa) is a monitoring and self-healing [cloud native](https://github.com/cncf) kubernetes service.
 
 ## For more information
 
