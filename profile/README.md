@@ -17,4 +17,4 @@ plan, design, and build open source projects for real world use cases.
 
 ## For more information
 
-Contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
+If your a VC student and interested in contributing, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
