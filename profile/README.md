@@ -5,12 +5,15 @@ The VC-OSPO is an open source program office located at [Valencia College](https
 We create, develop, and host open source projects managed and contributed by students.
 
 Founded in the Fall of 2026 by Dr. Corey Leong, VC-OSPO is funded by the Federal Work Study program for 
-compensating open source student maintainers. VC-OSPO will also provide unpaid student internships to contribute
-to its open source projects. VC-OSPO is the first of its kind to fully support students 
-in the development, management, and contribution of open source code to help build future careers.
+compensating open source student maintainers. VC-OSPO also provides unpaid student internships to contribute
+code and documentation to its open source projects. VC-OSPO is the first of its kind to fully support students 
+in the development, management, and contribution of open source code to help build future careers. Students are empowered to 
+plan, design, and build open source projects for real world use cases.
 
 ## Current OSS project: 
 
 * [OS-Cascade](https://opendev.org/x/cascade) is a contact center as a service using [OpenStack](https://openstack.org) and [Asterisk](https://github.com/asterisk).
 
-For more information, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
+## For more information
+
+Contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
