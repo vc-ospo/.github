@@ -19,6 +19,11 @@ plan, design, and build open source projects for real world use cases.
 
 * If you are a VC student and interested in a semester student internship, please contact the us below.  
 
+## Upcoming Events
+
+* We will host public meetings and workshops in 2027.
+* March 2027: More information to come 
+
 ## For more information
 
 If you are a VC student and interested in contributing, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
