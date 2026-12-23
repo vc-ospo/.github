@@ -15,6 +15,10 @@ plan, design, and build open source projects for real world use cases.
 * [OS-Cascade](https://opendev.org/x/cascade) is a contact center as a service using [OpenStack](https://openstack.org) and [Asterisk](https://github.com/asterisk).
 * [PodSpa](https://github.com/podspa) is a monitoring and self-healing [cloud native](https://github.com/cncf) kubernetes service.
 
+## Student Internships
+
+* If you are a VC student and interested in a semester student internship, please contact the us below.  
+
 ## For more information
 
 If you are a VC student and interested in contributing, contact the VC-OSPO Executive Director, [Dr. Corey Leong](https://www.linkedin.com/in/profcorey/).
