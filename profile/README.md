@@ -1,6 +1,6 @@
 # Valencia College Open Source Program Office
 
-The VC-OSPO is an open source program office located at [Valencia College](https://valenciacollege.edu) in Orlando, Florida.
+The VC-OSPO is an open source program office located in the School of Engineering, Technology, and Advanced Manufacturing at [Valencia College](https://valenciacollege.edu) in Orlando, Florida.
 
 We create, develop, and host open source projects managed and contributed by students.
 
