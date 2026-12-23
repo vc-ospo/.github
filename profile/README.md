@@ -10,9 +10,10 @@ code and documentation to its open source projects. VC-OSPO is the first of its 
 in the development, management, and contribution of open source code to help build future careers. Students are empowered to 
 plan, design, and build open source projects for real world use cases.
 
-## Current OSS project: 
+## Current VC-OSPO projects: 
 
 * [OS-Cascade](https://opendev.org/x/cascade) is a contact center as a service using [OpenStack](https://openstack.org) and [Asterisk](https://github.com/asterisk).
+* [PodSpa](https://github.com/podspa) is a monitoring and self-healing kubernetes service.
 
 ## For more information
 
