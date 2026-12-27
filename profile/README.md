@@ -12,7 +12,7 @@ Our mission is to empower and enhance the student experience through open source
 
 Our goals are:
 
-1. Student-led open source delivery on real-world systems.
+1. Student-led open source development, management, and delivery of real-world systems.
 2. Career-building internships and maintainer positions for students.
 3. Sustainable upstream practices such as documentation, security, licensing, and community standards.
 4. Public collaboration via conferences, workshops, and meetings.
