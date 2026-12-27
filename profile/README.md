@@ -24,7 +24,7 @@ Our goals are:
 
 ## Student Internships
 
-* If you are a VC student and interested in a semester student internship, please contact the us below.  
+* If you are a VC student and interested in a semester student internship, please contact us below.  
 
 ## Upcoming Events
 
